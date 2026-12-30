@@ -209,3 +209,10 @@ p{margin:0 0 1em}
 
 /* OOTD Viral: hero tanpa gelombang, rapikan ruang bawah hero */
 .hero .wrap{padding-bottom:clamp(2.4rem,5vw,3.8rem)}
+
+/* v2: foto produk, tabel produk, peta tautan afiliasi */
+.prodcell{display:flex;gap:.65rem;align-items:flex-start;min-width:210px}
+.thumb{flex:0 0 64px;width:64px;height:64px;border-radius:9px;object-fit:cover;background:var(--sand);border:1px solid var(--line);display:block}
+.tbl-wrap table.tbl-prod{min-width:800px}
+.tbl-wrap table.tbl-prod td:last-child{white-space:nowrap}
+.tbl-wrap table.tbl-prod td .note{font-size:.76rem}
