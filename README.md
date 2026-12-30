@@ -44,26 +44,35 @@ Setiap kategori yang belum ada artikelnya menampilkan daftar “berikutnya di ka
 
 ---
 
-## 2. Cara unggah ke Cloudflare Pages
+## 2. Cara online-kan situs di Cloudflare Pages
 
-### Opsi A — Direct Upload (paling cepat, ±5 menit)
+Semua file sudah ada di repo GitHub `musliadi07-a11y/sungailaut` (branch `main`, `index.html` di root). Tinggal disambungkan ke Cloudflare Pages — sekali sambung, setiap perubahan di GitHub otomatis ter-deploy.
 
-1. Buka `dash.cloudflare.com` → **Workers & Pages** → **Create** → tab **Pages** → **Upload assets**.
+### Opsi A — Connect to Git (disarankan; bisa dikerjakan dari browser HP)
+
+1. Buka `dash.cloudflare.com` → login/daftar (gratis, tanpa kartu) → menu kiri **Workers & Pages** → **Create** → tab **Pages** → **Connect to Git**.
+2. Pilih **GitHub** → login GitHub → **Authorize** → pada layar izin, pilih akun `musliadi07-a11y` → **Only select repositories** → centang **sungailaut** → **Install & Authorize**.
+3. Pilih repo **sungailaut** → **Begin setup**.
+4. Isi:
+   - **Project name**: `sungailaut`
+   - **Production branch**: `main`
+   - **Framework preset**: *None*
+   - **Build command**: kosongkan
+   - **Build output directory**: `/`
+5. **Save and Deploy** → tunggu ±1 menit → situs hidup di `https://sungailaut.pages.dev`.
+6. Cek: beranda, satu kategori, satu artikel, lalu alamat asal (`/ngawur`) harus memunculkan halaman 404.
+7. Update berikutnya: edit/commit di GitHub → Cloudflare otomatis deploy ulang.
+
+> Kalau di langkah 4 kolom **Build output directory** menolak diisi `/`, coba kosongkan juga — Cloudflare memakai root repo sebagai output bila build command kosong.
+
+### Opsi B — Direct Upload (cadangan, tanpa GitHub)
+
+1. `dash.cloudflare.com` → **Workers & Pages** → **Create** → tab **Pages** → **Upload assets**.
 2. Nama project: `sungailaut` → **Create project**.
-3. **Drag folder `sungailaut` ini** (folder yang berisi `index.html`) ke kotak unggah → **Deploy site**.
-4. Situs hidup di `https://sungailaut.pages.dev`. Cek: beranda, satu kategori, satu artikel, dan alamat ngawur (mis. `/ngawur`) harus memunculkan halaman 404.
-5. Update berikutnya: buka project → **Create new deployment** → drag folder lagi.
+3. Drag folder `sungailaut/` (hasil ekstrak zip; folder yang berisi `index.html`) ke kotak unggah → **Deploy site**.
+4. Update berikutnya: **Create new deployment** → drag folder lagi.
 
-### Opsi B — GitHub (auto-deploy tiap kali file diubah)
-
-1. Buat repo GitHub baru, mis. `sungailaut` (boleh private). Unggah **isi folder ini** ke root repo (jadi `index.html` ada sejajar dengan `README.md`).
-2. Cloudflare Pages → **Connect to Git** → pilih repo → **Begin setup**.
-3. Framework preset: **None**. Build command: kosongkan (atau `exit 0`). Build output directory: `/`.
-4. **Save and Deploy**. Setiap push ke `main` otomatis ter-deploy.
-
-Paket gratis Cloudflare Pages saat ini: bandwidth & request tak terbatas, 500 build/bulan (cek ulang di cloudflare.com bila ragu).
-
----
+**Repo ini publik** supaya gampang dibuka dari HP tanpa login: `github.com/musliadi07-a11y/sungailaut`. Isinya hanya kerangka situs (tanpa data pribadi). Kalau mau privat: Settings → General → paling bawah **Change visibility**. Cloudflare Pages tetap bisa tersambung ke repo privat asalkan repo itu dicentang saat authorize.
 
 ## 3. Pasang domain
 
