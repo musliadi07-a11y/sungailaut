@@ -1,22 +1,19 @@
-Folder foto produk asli.
+Foto produk asli, diambil dari foto utama listing Shopee (30 Desember 2026).
 
-Nama file yang ditunggu halaman (taruh di folder ini, huruf kecil semua):
-  dress-01.jpg  ->  Dress midi A-line rayon polos, lengan panjang
-  dress-02.jpg  ->  Dress rayon simple polos (model dasar)
-  dress-03.jpg  ->  Dress maxi chiffon berfuring, motif kecil
-  dress-04.jpg  ->  Dress scuba A-line tanpa furing
-  dress-05.jpg  ->  Dress brokat atau emboss simple
-  dress-06.jpg  ->  Dress satin lengan panjang
-  dress-07.jpg  ->  Dress korean style kerah pita
-  dress-08.jpg  ->  Dress tunik panjang (gamis) polos
-  atasan-01.jpg  ->  Blouse kerah pita (tie-neck), lengan panjang
-  atasan-02.jpg  ->  Kaos atau rajut polos kerah bulat
-  atasan-03.jpg  ->  Kemeja full button oversize
-  atasan-04.jpg  ->  Blouse back ribbon
-  atasan-05.jpg  ->  Blouse rajut tipis (knit)
-  atasan-06.jpg  ->  Crop blouse puff sleeve
-  atasan-07.jpg  ->  Blouse motif floral kecil
-  atasan-08.jpg  ->  Blouse kerah V longgar
+  dress-01.jpg  ->  Yasmin Dress Kondangan Satin Silk Mix Brokat dan Payet
+  dress-02.jpg  ->  Aulia Dress Brukat Satin Velvet Kombinasi Tile Spanggel
+  dress-03.jpg  ->  Vina Dress Burgundy Model Duyung
+  dress-04.jpg  ->  Raya Dress Satu Set: Inner, Outer, dan Rok Tutu
+  dress-05.jpg  ->  Davira Dress Susun Full Brukat
+  dress-06.jpg  ->  ALEA Dress Gamis Pesta Velvet Mix Brokat Tile
+  dress-07.jpg  ->  NAURA Dress Maxi Pesta Payet
+  dress-08.jpg  ->  Julia Dress Velvet Mix Tille Aplikasi Payet
+  dress-09.jpg  ->  Chiobushop Sibel II Long Dress Hijab Putih Ivory
+  dress-10.jpg  ->  Gamis Set Hijab Armani Silk
+  dress-11.jpg  ->  Ellin Hijab Batika Dress Maxmara Luxs
+  dress-12.jpg  ->  Dress Tiana Bunga Midi Brokat Lengan Pendek
+  setelan-01.jpg  ->  Dailysunnydress Setelan Raya: Tunik, Outer Kamari, Hijab Bella Square, Inner Manset, Celana Cutbray
+  setelan-02.jpg  ->  Kamari Setelan Outfit Edisi Raya: Hijab Bella Square, Tunik, Celana Knit
+  setelan-03.jpg  ->  Sadrina Daily Outfit Oneset Baju Muslim Remaja Anti UV
 
-Kalau file belum ada, halaman menampilkan ikon slot (slot-dress.svg / slot-atasan.svg).
-Rasio 1:1 (persegi), sisi 400-800 px cukup. Simpan dari foto listing Shopee produk yang benar-benar dipilih.
+slot-dress.svg dan slot-atasan.svg adalah ikon cadangan kalau foto tidak termuat.
