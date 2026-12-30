@@ -7,8 +7,10 @@ Tanpa build, tanpa database, tanpa font/aset eksternal. Semua halaman HTML jadi:
 - **Sosmed**: @sungailaut (TikTok, Instagram, YouTube) — sudah terpasang di footer & beranda
 - **Domain**: `https://sungailaut.id` (semua tautan internal memakai path root, jadi pindah domain tidak merusak tautan)
 
-> **Status:** kerangka. Tiga artikel masih berlabel **“Contoh kerangka”** dan punya kotak kuning `[isian]`.
-> Jangan submit ke Google Search Console sebelum Bagian 4 selesai.
+> **Status (30 Des 2026):** sudah live di **https://sungailaut.pages.dev** (Cloudflare Pages, auto-deploy dari repo ini).
+> Email, tanggal, dan nama penulis sudah diisi. **1 artikel terbit**: `teknik/cara-mancing-dasaran-sungai-arus-deras/`.
+> **2 artikel review produk** (`reel/...` dan `joran/...`) masih **draf**: `noindex`, tidak ditautkan dari halaman lain, belum masuk sitemap — sambungkan lagi setelah tabel produk & tautan Shopee diisi.
+> Canonical, sitemap, dan robots masih memakai `https://sungailaut.pages.dev` sampai domain dibeli; ganti sekali jalan setelah domain dipilih (lihat Bagian 3).
 
 ---
 
