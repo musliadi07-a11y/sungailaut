@@ -1,4 +1,4 @@
-/* sungailaut — skrip kecil (tanpa dependensi).
+/* OOTD Viral (sungailaut.my.id) — skrip kecil (tanpa dependensi).
    1) Tahun otomatis di footer. 2) Tandai tautan afiliasi keluar (rel + atribut). */
 (function () {
   var y = document.getElementById('year');
