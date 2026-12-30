@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- OOTD Viral (sungailaut.my.id): 16 URL. Beranda, 7 kategori, /rekomendasi/, 1 artikel produk (dress), 1 artikel tips, 5 halaman info. Artikel atasan masih kerangka noindex, belum masuk sitemap. -->
+<!-- OOTD Viral (sungailaut.my.id): 17 URL. Beranda, 7 kategori, /rekomendasi/, 2 artikel produk (dress, atasan), 1 artikel tips, 5 halaman info. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sungailaut.my.id/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://sungailaut.my.id/dress/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -11,6 +11,7 @@
   <url><loc>https://sungailaut.my.id/tips/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sungailaut.my.id/rekomendasi/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://sungailaut.my.id/dress/dress-kondangan-hijab-di-bawah-300rb/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sungailaut.my.id/atasan/atasan-wanita-korean-style/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://sungailaut.my.id/tips/panduan-ukuran-dress-online/</loc><lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sungailaut.my.id/tentang/</loc><lastmod>2026-12-30</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://sungailaut.my.id/metode-review/</loc><lastmod>2026-12-30</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
