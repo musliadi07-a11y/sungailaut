@@ -5,7 +5,7 @@ Nama repo dan proyek Cloudflare Pages tetap `sungailaut` (jangan diganti).
 
 Isi situs: baju viral cewek (dress, atasan, setelan & kulot, outer), artikel berorientasi beli, plus halaman `/rekomendasi/` sebagai tujuan semua tautan di bio TikTok dan Instagram (@ootdviral).
 
-## Status isi (30 Desember 2026)
+## Status isi (31 Desember 2026)
 
 | Halaman | Status | robots |
 |---|---|---|
@@ -14,11 +14,15 @@ Isi situs: baju viral cewek (dress, atasan, setelan & kulot, outer), artikel ber
 | `/tips/panduan-ukuran-dress-online/` | artikel lengkap, tanpa tautan | index |
 | `/dress/dress-kondangan-hijab-di-bawah-300rb/` | **lengkap: 12 dress + 5 setelan, foto asli, tautan produk** | index |
 | `/atasan/atasan-wanita-korean-style/` | **lengkap: 14 atasan korean style, foto asli, tautan produk** | index |
+| `/atasan/atasan-kerja-wanita-kantoran/` | **lengkap: 8 atasan kerja kantoran (foto asli, tautan produk)** | index |
+| `/perbandingan/bahan-atasan-adem-cuaca-panas/` | **lengkap: perbandingan 5 bahan + 8 atasan (foto asli, tautan produk)** | index |
+| `/setelan-kulot/setelan-one-set-wanita/` | **lengkap: 5 setelan one set + isi paket (foto asli, tautan produk)** | index |
+| `/dress/dress-lebaran-2027/` | **lengkap: 8 dress/gamis + 3 setelan raya + perkiraan tanggal Lebaran 2027** | index |
 | `/rekomendasi/` | **lengkap: 31 produk (12 dress, 5 setelan, 14 atasan)** | index |
 | `/tentang/`, `/metode-review/`, `/disclosure/`, `/privasi/`, `/kontak/` | jadi | index |
 | `404.html` | jadi | noindex |
 
-`sitemap.xml` berisi 17 URL.
+`sitemap.xml` berisi 21 URL (7 artikel: 5 artikel produk, 1 perbandingan bahan, 1 panduan ukuran).
 
 ## Produk yang tayang (31 produk, 32 tautan masuk, 2 batch)
 
@@ -97,6 +101,10 @@ dress/index.html            kategori + kartu artikel
 dress/dress-kondangan-hijab-di-bawah-300rb/index.html    artikel lengkap (12 dress + 5 setelan)
 atasan/index.html
 atasan/atasan-wanita-korean-style/index.html             artikel lengkap (14 atasan)
+atasan/atasan-kerja-wanita-kantoran/index.html           artikel lengkap (8 atasan kerja)
+perbandingan/bahan-atasan-adem-cuaca-panas/index.html    artikel perbandingan bahan (8 atasan)
+setelan-kulot/setelan-one-set-wanita/index.html          artikel lengkap (5 setelan)
+dress/dress-lebaran-2027/index.html                      artikel lengkap (8 dress + 3 setelan)
 setelan-kulot/ outer/ lookbook/ perbandingan/ tips/      kategori
 tips/panduan-ukuran-dress-online/index.html              artikel lengkap (indexed)
 rekomendasi/index.html      hub 31 produk (indexed)
